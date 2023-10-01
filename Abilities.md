@@ -1,6 +1,6 @@
 ### Stat Key
-            |Determination|Confidence|Wit|Morale|Focus|Damage|Size|Offset X| Offset Y| Speed| 
-|Description|-            | -        |-  |-     | -   | -    | -  |-       | -       | -    |
+|Determination|Confidence|Wit|Morale|Focus|Damage|Size|Offset X| Offset Y| Speed| 
+|-            | -        |-  |-     | -   | -    | -  |-       | -       | -    |
 
 ### Passive Abilities
 |Name|Determination|Confidence|Wit|Morale|Focus|Damage|Size|Offset X| Offset Y| Speed| 
