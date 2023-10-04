@@ -1,17 +1,20 @@
 Environment
 
 Lab
-|Type|Attack Range|Movement Speed|Toughness|Attack Damage|Effects|Logic|Classification|
-|-   |-           |-             |-        |-            |-      |-    | -            |
-|Rat|Melee|Fast|Frail|1/50 player health|disease/bleed|-|Pack Grunt|
-|Monkey|Medium|Fast|Mediocre|5 +1% player health|Slow player 15% for 5s|-|Rogue|
-|Scientist 1|Melee|Medium|Tough|33% (this is pretty brutal)|0% damage if Logos Weapon, disable player weapon for 5s on hit if Ethos weapon|-|Fighter|
-|Scientist 2|Medium|Medium|Mediocre|10% character health|immune to damage when holding pathos weapon (does this mean a pathos FLASK?)|-|Rogue|
-|Scientist 3|Long|Slow|Frail|1% player health|attacks lower focus level. when player below certain level, attacks deal 25% player health. Effect nullified if holding ethos weapon|-|Ranger|
-|???|Melee|Medium|Mediocre|lowish % player health|siphons player health with syringe, can heal self or other enemies|-|Healer|
+|Type|Movement Speed|Toughness|Attack Range|Attack Damage|Attack Pattern|Effects|Logic|Classification|
+|-   |-           |-             |-        |-            |-             |-      | -   | -            |
+|Rat|Fast|Frail|Melee|1/50 player health|quick, unpredictable, attacks infrequently but stays in packs|disease/bleed|-|Pack Grunt|
+|Test Monkey Menace|Fast|Mediocre|Medium|5 +1% player health|Picks up debris and throws it, swings and jumps around level|Slow player 15% for 5s|-|Rogue|
+|(Security Guard might work better?)/Scientist 1|Medium|Tough|Melee|33% (this is pretty brutal)|Straightforward, charge player and keep close|0% damage if Logos Weapon, disable player weapon for 5s on hit if Ethos weapon|-|Fighter|
+|Scientist 2/Beaker Brawler|Medium|Mediocre|Medium|10% character health|Keeps medium distance from player and throws flasks for splash damage|immune to damage when holding pathos weapon (does this mean a pathos FLASK?)|-|Rogue|
+|Scientist 3|Slow|Frail|Long|1% player health|snipes player from a long distance with labware and gadgets|attacks lower focus level. when player below certain level, attacks deal 25% player health. Effect nullified if holding ethos weapon|-|Ranger|
+|???|Medium|Mediocre|Melee|lowish % player health|siphons player health with syringe|can heal self or other enemies|-|Healer|
+|Janitor Juggernaut|Slow|Extreme|Melee|High|Uses mop to attack and bucket to defend|Can heal self by picking up fight debris|-|Tank|
 
 
 
 Office
-|Type|Attack Range|Movement Speed|Toughness|Attack Damage|Effects|Logic|
-|-   |-           |-             |-        |-            |-      |-    |
+|Type|Attack Range|Movement Speed|Toughness|Attack Damage|Attack Pattern|Effects|Logic|Classification|
+|-   |-           |-             |-        |-            |-             |-      |-    | -            |
+|Data Analyst Demon|Medium|Slow|Medium|-|Throws calculators and spreadsheets|Papercuts?|-|Rogue|
+|File Clerk Phantom|Medium|Medium|Medium|Medium|Charges player with a rolling cabinet|Can hide in debris for invincibility for 3s|-|Fighter|
