@@ -20,5 +20,6 @@
 ### Office
 |Type|Attack Range|Movement Speed|Toughness|Attack Damage|Attack Pattern|Effects|Logic|Classification|
 |-   |-           |-             |-        |-            |-             |-      |-    | -            |
-|Data Analyst Demon|Medium|Slow|Medium|-|Throws calculators and spreadsheets|Papercuts?|-|Rogue|
+|Data Analyst Mindslave|Medium|Slow|Medium|-|Throws calculators and spreadsheets|Papercuts?|-|Rogue|
 |File Clerk Phantom|Medium|Medium|Medium|Medium|Charges player with a rolling cabinet|Can hide in debris for invincibility for 3s|-|Fighter|
+HR Hypnotist|Melee|Medium|Low|Medium|Throw red tape that wraps the player|Slows player movement if wrapped, but repels environment's "fly"/annoying mobs|-|Fighter|
