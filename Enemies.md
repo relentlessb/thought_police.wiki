@@ -1,6 +1,10 @@
-Environment
+# Enemies
 
-Lab
+## Enemy Stat Explanations
+
+## Environments
+
+### Lab
 |Type|Movement Speed|Toughness|Attack Range|Attack Damage|Attack Pattern|Effects|Logic|Classification|
 |-   |-           |-             |-        |-            |-             |-      | -   | -            |
 |Rat|Fast|Frail|Melee|1/50 player health|quick, unpredictable, attacks infrequently but stays in packs|disease/bleed|-|Pack Grunt|
@@ -13,7 +17,7 @@ Lab
 
 
 
-Office
+### Office
 |Type|Attack Range|Movement Speed|Toughness|Attack Damage|Attack Pattern|Effects|Logic|Classification|
 |-   |-           |-             |-        |-            |-             |-      |-    | -            |
 |Data Analyst Demon|Medium|Slow|Medium|-|Throws calculators and spreadsheets|Papercuts?|-|Rogue|
