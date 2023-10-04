@@ -1,8 +1,8 @@
 # Enemies
 
-## Enemy Stat Explanations
+## Stat Explanations
 
-## Environments
+## Enemies by Location
 
 ### Lab
 |Type|Movement Speed|Toughness|Attack Range|Attack Damage|Attack Pattern|Effects|Logic|Classification|
