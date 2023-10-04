@@ -1,6 +1,23 @@
 # Enemies
 
 ## Stat Explanations
+* Health - how much damage the enemy can absorb
+* Speed - how fast the enemy can move
+* Stand Distance - the distance at which the enemy preferentially stands from the player (distance while attacking)
+* Pursuit Distance - the distance to which the enemy will track the player (deaggro distance/when they give up the chase)
+* Mass/Weight - a reduction factor for knockback effects
+
+## General Enemy Type Guidelines
+When planning an enemy, the below types can serve as a springboard for ideas and are not to be seen as hard rules.
+
+From a balancing perspective, these parameters should also be helpful and should remain relatively up to date throughout development as we figure out how gameplay feels.
+|Type|Health|Damage|Armor|Speed|Skills|Drop Rate|
+|-|-|-|-|-|-|-|
+|Grunt|Low|Low to Medium|Low|Medium|Basic attacks|High, but low value|
+|Tank|Very High|Low|High|Slow|Protective/Shielding|Medium (Mid value)|
+|Fighter|Medium|High|Low|High|Powerful attacks|Medium (Mid value, maybe drop neat weapons)|
+|Caster/Ranger|Low|Medium|Low|Medium|Ranged attacks|Medium to High (maybe drop neat consumable weapons)|
+|Rogue|Low|Medium to High|Low|High|Status effects, sneak attacks, dodges|High (stealth and trap consumables)|
 
 ## Enemies by Location
 
