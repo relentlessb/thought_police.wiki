@@ -7,6 +7,17 @@
 * Pursuit Distance - the distance to which the enemy will track the player (deaggro distance/when they give up the chase)
 * Mass/Weight - a reduction factor for knockback effects
 
+## Skill Explanations
+Enemies have two skill slots:
+* Attack Skill: these apply status effects to the player on a percent-likelihood basis.
+* Passive Skill: these apply buffs/debuffs to the base enemy and generally have an effect on motion or stats. These can be used to create "variant" enemies from a base enemy
+
+Both of these skills are available as drop-in slots, but the current implementation gives only one option per slot.
+
+For active abilities, having one slot is useful since it gives each enemy the opportunity of a "signature" move.
+
+To get around the single passive ability restriction, it is likely the best to create a passive skill that alters multiple stats for each variant enemy desired.
+
 ## General Enemy Type Guidelines
 When planning an enemy, the below types can serve as a springboard for ideas and are not to be seen as hard rules.
 
