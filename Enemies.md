@@ -40,8 +40,9 @@ From a balancing perspective, these parameters should also be helpful and should
 |(Security Guard might work better?)/Scientist 1|Medium|Tough|Melee|33% (this is pretty brutal)|Straightforward, charge player and keep close|0% damage if Logos Weapon, disable player weapon for 5s on hit if Ethos weapon|-|Fighter|
 |Scientist 2/Beaker Brawler|Medium|Mediocre|Medium|10% character health|Keeps medium distance from player and throws flasks for splash damage|immune to damage when holding pathos weapon (does this mean a pathos FLASK?)|-|Rogue|
 |Scientist 3|Slow|Frail|Long|1% player health|snipes player from a long distance with labware and gadgets|attacks lower focus level. when player below certain level, attacks deal 25% player health. Effect nullified if holding ethos weapon|-|Ranger|
-|???|Medium|Mediocre|Melee|lowish % player health|siphons player health with syringe|can heal self or other enemies|-|Healer|
-|Janitor Juggernaut|Slow|Extreme|Melee|High|Uses mop to attack and bucket to defend|Can heal self by picking up fight debris|-|Tank|
+|???| Medium| Mediocre| Melee| lowish % player health| siphons player health with syringe| can heal self or other enemies|-|Healer|
+|Janitor Juggernaut| Slow| Extreme| Melee| High| Uses mop to attack and bucket to defend| Can heal self by picking up fight debris|-|Tank|
+|Petri Dish Slime| Slow | Frail | Low | Low | Jumps randomly, and at times toward player | Can poison player and heals over time | - | Grunt|
 
 
 
