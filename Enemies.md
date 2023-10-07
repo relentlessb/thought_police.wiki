@@ -43,7 +43,7 @@ From a balancing perspective, these parameters should also be helpful and should
 |???| Medium| Mediocre| Melee| lowish % player health| siphons player health with syringe| can heal self or other enemies|-|Healer|
 |Janitor Juggernaut| Slow| Extreme| Melee| High| Uses mop to attack and bucket to defend| Can heal self by picking up fight debris|-|Tank|
 |Petri Dish Slime| Slow | Frail | Low | Low | Jumps randomly, and at times toward player | Can poison player and heals over time | - | Grunt|
-|Dr. Frankenstein | Slow | Frail | N/A| N/A| Creates Monsters to attack player with high toughness and Damage | - | Caster/Summer|
+|Dr. Frankenstein | Slow | Frail | N/A| N/A| Creates Monsters to attack player with high toughness and Damage | - | - | Caster/Summer|
 
 
 ### Office
