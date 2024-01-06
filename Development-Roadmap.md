@@ -16,6 +16,9 @@ A high-level overview of what features are required to complete a minimum viable
 * Music
 * Sound Effects
 
+# Nice-to-Haves
+* Options Menu (resolution/control remap)
+
 # Game Release Steps
 * Binary/Game Compile
 * Installer
