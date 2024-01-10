@@ -18,7 +18,8 @@ A high-level overview of what features are required to complete a minimum viable
 
 # Nice-to-Haves
 * Options Menu (resolution/control remap)
+* Android build
 
 # Game Release Steps
-* Binary/Game Compile
+* Binary/Game Compile (Windows)
 * Installer
